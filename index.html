@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulations réseau – Atelier technologier WAN</title>
+<meta name="description" content="Simulations interactives des TP réseau (routage, MPLS, VPN, Frame Relay) proposées par Atelier technologier WAN – Roudayna Nasrallah, RSI31, ISET Nabeul.">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head><body>
+<div class="app">
+<aside class="side">
+  <img class="logo" src="assets/logo.svg" alt="Logo réseau" width="64" height="64">
+  <p class="pr">WAN# show tp</p>
+  <h2 class="nm">Atelier technologier WAN</h2>
+  <p class="sub">Simulations des TP réseau</p>
+  <p class="sub">ISET Nabeul · 2026–2027</p>
+  <p class="auth"><b>Roudayna Nasrallah</b><span>Classe RSI31</span></p>
+  <nav class="flt" aria-label="Filtrer par thème">
+<button class="f" data-f="all" aria-pressed="true"><i class="dot" style="background:#edeedb"></i><span>Tous les TP</span><b>10</b></button>
+<button class="f" data-f="mpls" aria-pressed="false"><i class="dot" style="background:#c27a88"></i><span>MPLS</span><b>3</b></button>
+<button class="f" data-f="routage" aria-pressed="false"><i class="dot" style="background:#6e7050"></i><span>Routage</span><b>2</b></button>
+<button class="f" data-f="services" aria-pressed="false"><i class="dot" style="background:#c3a5a6"></i><span>Services et tunnels</span><b>3</b></button>
+<button class="f" data-f="wan" aria-pressed="false"><i class="dot" style="background:#8f4a5b"></i><span>WAN</span><b>2</b></button>
+  </nav>
+</aside>
+<div class="content">
+<header class="hero"><div class="in hero-in"><div class="txt">
+  <p class="who">Roudayna Nasrallah · RSI31</p>
+  <h1>Simulations des TP réseau</h1>
+  <p class="count">10 simulations · 330 diapositives · 174 commandes à taper</p>
+</div>
+  <svg class="hero-art" viewBox="0 0 300 220" aria-hidden="true">
+    <g class="hl"><line x1="150" y1="110" x2="50" y2="40"/><line x1="150" y1="110" x2="250" y2="40"/><line x1="150" y1="110" x2="50" y2="180"/><line x1="150" y1="110" x2="250" y2="180"/><line x1="50" y1="40" x2="250" y2="40"/><line x1="50" y1="180" x2="250" y2="180"/></g>
+    <g class="hp"><line class="f1" x1="150" y1="110" x2="50" y2="40"/><line class="f2" x1="150" y1="110" x2="250" y2="40"/><line class="f1" x1="150" y1="110" x2="50" y2="180"/><line class="f2" x1="150" y1="110" x2="250" y2="180"/><line class="f1" x1="50" y1="40" x2="250" y2="40"/><line class="f2" x1="50" y1="180" x2="250" y2="180"/></g>
+    <g class="hn"><circle cx="50" cy="40" r="14"/><circle cx="250" cy="40" r="14"/><circle cx="50" cy="180" r="14"/><circle cx="250" cy="180" r="14"/></g>
+    <circle class="hc" cx="150" cy="110" r="26"/><path d="M137 110h26M156 100l10 10-10 10" class="ha"/>
+  </svg>
+</div></header>
+<main><div class="in">
+<section class="grp" data-cat="mpls"><div class="grp-h"><h2><i class="dot" style="background:#c27a88"></i>MPLS</h2><p>Backbone OSPF, commutation par labels et VPN de couche 3.</p></div><article class="tp">
+  <div class="tpn"><svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true" class="ico"><line class="ln" x1="10" y1="32" x2="54" y2="32"/><circle class="n" cx="10" cy="32" r="5"/><circle class="n" cx="32" cy="32" r="5"/><circle class="n" cx="54" cy="32" r="5"/><rect class="lbl a" x="6" y="26" width="9" height="12" rx="2"/><rect class="lbl b" x="6" y="26" width="9" height="12" rx="2"/></svg><b>TP1 · I</b><span>GNS3</span></div>
+  <div class="tpb"><h3><a href="simulations/tp1-partie1/index.html">Backbone MPLS (partie I)</a></h3><p>Backbone OSPF zone 0 sur SP1, SP2 et SP3, loopbacks en /25 et préparation du client EIGRP AS 100 (SIEGE et AGENCE).</p>
+    <div class="chips"><code>interface loopback 0</code><code>show ip ospf neighbor</code></div>
+    <div class="meta"><span>29 diapositives</span><span>12 commandes à taper</span><span class="badge real">Captures réelles</span></div></div>
+  <div class="tpa"><a class="dl" href="html5/TP1_Partie1_Simulation.html" download>Télécharger en HTML5</a></div>
+</article><article class="tp">
+  <div class="tpn"><svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true" class="ico"><line class="ln" x1="10" y1="32" x2="54" y2="32"/><circle class="n" cx="10" cy="32" r="5"/><circle class="n" cx="32" cy="32" r="5"/><circle class="n" cx="54" cy="32" r="5"/><rect class="lbl a" x="6" y="26" width="9" height="12" rx="2"/><rect class="lbl b" x="6" y="26" width="9" height="12" rx="2"/></svg><b>TP1 · II</b><span>Console IOS</span></div>
+  <div class="tpb"><h3><a href="simulations/tp1-partie2/index.html">Activation de MPLS / LDP (partie II)</a></h3><p>Activation de MPLS et LDP sur le backbone, vérification de la LIB, de la LFIB et du chemin des labels.</p>
+    <div class="chips"><code>mpls ldp router-id loopback0 force</code><code>show mpls forwarding-table</code></div>
+    <div class="meta"><span>19 diapositives</span><span>10 commandes à taper</span><span class="badge">Écrans reconstitués</span></div></div>
+  <div class="tpa"><a class="dl" href="html5/TP1_Partie2_Simulation.html" download>Télécharger en HTML5</a></div>
+</article><article class="tp">
+  <div class="tpn"><svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true" class="ico"><line class="ln" x1="10" y1="32" x2="54" y2="32"/><circle class="n" cx="10" cy="32" r="5"/><circle class="n" cx="32" cy="32" r="5"/><circle class="n" cx="54" cy="32" r="5"/><rect class="lbl a" x="6" y="26" width="9" height="12" rx="2"/><rect class="lbl b" x="6" y="26" width="9" height="12" rx="2"/></svg><b>TP2</b><span>GNS3 + Wireshark</span></div>
+  <div class="tpb"><h3><a href="simulations/tp2-vpn-mpls/index.html">VPN MPLS pour le client A</a></h3><p>VRF, RD et RT, EIGRP entre PE et CE, MP-BGP VPNv4 et analyse de la pile de deux labels dans Wireshark.</p>
+    <div class="chips"><code>ip vrf Client_A</code><code>show ip bgp vpnv4 all</code></div>
+    <div class="meta"><span>45 diapositives</span><span>21 commandes à taper</span><span>5 actions dans Wireshark</span><span class="badge">Écrans reconstitués</span></div></div>
+  <div class="tpa"><a class="dl" href="html5/TP2_VPN_MPLS_Simulation.html" download>Télécharger en HTML5</a></div>
+</article></section>
+<section class="grp" data-cat="routage"><div class="grp-h"><h2><i class="dot" style="background:#6e7050"></i>Routage</h2><p>BGP et redistribution entre protocoles de routage.</p></div><article class="tp">
+  <div class="tpn"><svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true" class="ico"><line class="ln" x1="14" y1="24" x2="50" y2="24"/><line class="ln" x1="14" y1="40" x2="50" y2="40"/><line class="fl" x1="14" y1="24" x2="50" y2="24"/><line class="fl rv" x1="14" y1="40" x2="50" y2="40"/><circle class="n" cx="10" cy="32" r="8"/><circle class="n" cx="54" cy="32" r="8"/></svg><b>Lab</b><span>Console IOS</span></div>
+  <div class="tpb"><h3><a href="simulations/lab-bgp/index.html">Lab BGP</a></h3><p>Client en eBGP avec deux FAI (AS 100 et AS 200), routes statiques côté client, puis lecture de la table BGP et tests de bout en bout.</p>
+    <div class="chips"><code>router bgp 100</code><code>neighbor 172.16.1.2 remote-as 200</code></div>
+    <div class="meta"><span>26 diapositives</span><span>15 commandes à taper</span><span class="badge">Écrans reconstitués</span></div></div>
+  <div class="tpa"><a class="dl" href="html5/Lab_BGP_Simulation.html" download>Télécharger en HTML5</a></div>
+</article><article class="tp">
+  <div class="tpn"><svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true" class="ico"><line class="ln" x1="14" y1="24" x2="50" y2="24"/><line class="ln" x1="14" y1="40" x2="50" y2="40"/><line class="fl" x1="14" y1="24" x2="50" y2="24"/><line class="fl rv" x1="14" y1="40" x2="50" y2="40"/><circle class="n" cx="10" cy="32" r="8"/><circle class="n" cx="54" cy="32" r="8"/></svg><b>TP</b><span>Console IOS</span></div>
+  <div class="tpb"><h3><a href="simulations/redistribution/index.html">Redistribution de routes</a></h3><p>Redistribution mutuelle entre OSPF, EIGRP et RIPv2 sur plusieurs routeurs, métriques de départ et rôle de la distance administrative.</p>
+    <div class="chips"><code>redistribute eigrp 1 subnets metric 50 metric-type 2</code><code>distance eigrp 90 105</code></div>
+    <div class="meta"><span>26 diapositives</span><span>14 commandes à taper</span><span class="badge">Écrans reconstitués</span></div></div>
+  <div class="tpa"><a class="dl" href="html5/TP_Redistribution_Simulation.html" download>Télécharger en HTML5</a></div>
+</article></section>
+<section class="grp" data-cat="services"><div class="grp-h"><h2><i class="dot" style="background:#c3a5a6"></i>Services et tunnels</h2><p>DHCP, NAT et VPN IPsec ou GRE entre sites distants.</p></div><article class="tp">
+  <div class="tpn"><svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true" class="ico"><rect class="tube" x="14" y="24" width="36" height="16" rx="8"/><line class="fl" x1="20" y1="32" x2="44" y2="32"/><circle class="n" cx="8" cy="32" r="5"/><circle class="n" cx="56" cy="32" r="5"/><rect class="lock" x="28" y="30" width="8" height="7" rx="1.5"/><path class="shk" d="M30 30v-2a2 2 0 0 1 4 0v2"/></svg><b>TP3</b><span>Console IOS</span></div>
+  <div class="tpb"><h3><a href="simulations/tp3-dhcp-nat/index.html">DHCP et NAT</a></h3><p>DHCP centralisé avec relais, NAT statique pour publier les serveurs, NAT dynamique puis PAT pour l&#x27;accès Internet.</p>
+    <div class="chips"><code>ip helper-address 10.10.10.2</code><code>ip nat inside source list NAT interface s0/1/0 overload</code></div>
+    <div class="meta"><span>29 diapositives</span><span>20 commandes à taper</span><span class="badge">Écrans reconstitués</span></div></div>
+  <div class="tpa"><a class="dl" href="html5/TP3_DHCP_NAT_Simulation.html" download>Télécharger en HTML5</a></div>
+</article><article class="tp">
+  <div class="tpn"><svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true" class="ico"><rect class="tube" x="14" y="24" width="36" height="16" rx="8"/><line class="fl" x1="20" y1="32" x2="44" y2="32"/><circle class="n" cx="8" cy="32" r="5"/><circle class="n" cx="56" cy="32" r="5"/><rect class="lock" x="28" y="30" width="8" height="7" rx="1.5"/><path class="shk" d="M30 30v-2a2 2 0 0 1 4 0v2"/></svg><b>TP5</b><span>GNS3 + Wireshark</span></div>
+  <div class="tpb"><h3><a href="simulations/tp5-vpn-ipsec/index.html">VPN IPsec site à site</a></h3><p>Politique ISAKMP de phase 1, transform-set et crypto map de phase 2, compteurs des SA, puis analyse Wireshark des échanges ISAKMP et des paquets ESP.</p>
+    <div class="chips"><code>crypto isakmp policy 10</code><code>show crypto ipsec sa</code></div>
+    <div class="meta"><span>39 diapositives</span><span>19 commandes à taper</span><span>5 actions dans Wireshark</span><span class="badge">Écrans reconstitués</span></div></div>
+  <div class="tpa"><a class="dl" href="html5/TP5_VPN_IPsec_Simulation.html" download>Télécharger en HTML5</a></div>
+</article><article class="tp">
+  <div class="tpn"><svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true" class="ico"><rect class="tube" x="14" y="24" width="36" height="16" rx="8"/><line class="fl" x1="20" y1="32" x2="44" y2="32"/><circle class="n" cx="8" cy="32" r="5"/><circle class="n" cx="56" cy="32" r="5"/><rect class="lock" x="28" y="30" width="8" height="7" rx="1.5"/><path class="shk" d="M30 30v-2a2 2 0 0 1 4 0v2"/></svg><b>TP5 bis</b><span>GNS3 + Wireshark</span></div>
+  <div class="tpb"><h3><a href="simulations/tp5bis-gre-ipsec/index.html">Tunnel GRE over IPsec</a></h3><p>Tunnel GRE entre deux sites derrière du NAT, double en-tête IP observé dans Wireshark, puis chiffrement du flux GRE par IPsec.</p>
+    <div class="chips"><code>interface Tunnel 0</code><code>access-list 101 permit gre host 201.20.20.1 host 204.20.20.2</code></div>
+    <div class="meta"><span>48 diapositives</span><span>24 commandes à taper</span><span>7 actions dans Wireshark</span><span class="badge">Écrans reconstitués</span></div></div>
+  <div class="tpa"><a class="dl" href="html5/TP5bis_GRE_over_IPsec_Simulation.html" download>Télécharger en HTML5</a></div>
+</article></section>
+<section class="grp" data-cat="wan"><div class="grp-h"><h2><i class="dot" style="background:#8f4a5b"></i>WAN</h2><p>Circuits virtuels permanents, DLCI et topologie en étoile.</p></div><article class="tp">
+  <div class="tpn"><svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true" class="ico"><path class="cloud" d="M20 40a8 8 0 0 1 1-16 11 11 0 0 1 21-2 9 9 0 0 1 2 18z"/><line class="fl" x1="8" y1="54" x2="28" y2="38"/><line class="fl rv" x1="56" y1="54" x2="36" y2="38"/><circle class="n" cx="8" cy="54" r="4"/><circle class="n" cx="56" cy="54" r="4"/><circle class="pulse" cx="32" cy="31" r="3"/></svg><b>TP6</b><span>GNS3 + Wireshark</span></div>
+  <div class="tpb"><h3><a href="simulations/tp6-frame-relay/index.html">Frame Relay de base</a></h3><p>Encapsulation et LMI analysés dans Wireshark, ARP inverse, table de mappage dynamique puis statique.</p>
+    <div class="chips"><code>encapsulation frame-relay</code><code>frame-relay map ip 192.168.2.2 16 broadcast</code></div>
+    <div class="meta"><span>36 diapositives</span><span>18 commandes à taper</span><span>6 actions dans Wireshark</span><span class="badge">Écrans reconstitués</span></div></div>
+  <div class="tpa"><a class="dl" href="html5/TP6_FrameRelay_de_base_Simulation.html" download>Télécharger en HTML5</a></div>
+</article><article class="tp">
+  <div class="tpn"><svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true" class="ico"><path class="cloud" d="M20 40a8 8 0 0 1 1-16 11 11 0 0 1 21-2 9 9 0 0 1 2 18z"/><line class="fl" x1="8" y1="54" x2="28" y2="38"/><line class="fl rv" x1="56" y1="54" x2="36" y2="38"/><circle class="n" cx="8" cy="54" r="4"/><circle class="n" cx="56" cy="54" r="4"/><circle class="pulse" cx="32" cy="31" r="3"/></svg><b>TP6 bis</b><span>Console IOS</span></div>
+  <div class="tpb"><h3><a href="simulations/tp6bis-frame-relay-avance/index.html">Frame Relay avancé</a></h3><p>Routes statiques flottantes, panne d&#x27;un PVC sur interface multipoint, sous-interfaces point à point et RIPv2.</p>
+    <div class="chips"><code>int s1/1.16 point-to-point</code><code>frame-relay interface-dlci 16</code></div>
+    <div class="meta"><span>33 diapositives</span><span>21 commandes à taper</span><span class="badge">Écrans reconstitués</span></div></div>
+  <div class="tpa"><a class="dl" href="html5/TP6bis_FrameRelay_avance_Simulation.html" download>Télécharger en HTML5</a></div>
+</article></section>
+</div></main>
+<footer class="foot"><div class="in">Atelier technologier WAN – Roudayna Nasrallah, RSI31, ISET Nabeul, année universitaire 2026–2027.</div></footer>
+</div>
+</div>
+<script>
+(function(){var b=document.querySelectorAll('.f'),g=document.querySelectorAll('.grp');
+b.forEach(function(x){x.addEventListener('click',function(){var f=x.dataset.f;
+b.forEach(function(y){y.setAttribute('aria-pressed',y===x)});
+g.forEach(function(s){s.hidden=!(f==='all'||s.dataset.cat===f)});
+window.scrollTo({top:0,behavior:'smooth'})})})})();
+</script>
+</body></html>
